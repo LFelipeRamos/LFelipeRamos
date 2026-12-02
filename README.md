@@ -15,7 +15,7 @@
   &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://dice-dragons.vercel.app" title="Dice &amp; Dragons"><img src="./assets/icons/dice-dragons.svg" width="18" height="18" alt="Dice &amp; Dragons" /></a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/luizfelipefernanderamos/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/linkedin-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/linkedin-light.svg" /><img src="./assets/icons/linkedin-dark.svg" width="18" height="18" alt="LinkedIn" /></picture></a>
+  <a href="https://www.linkedin.com/in/luizfelipefernanderamos/" title="LinkedIn"><img src="./assets/icons/linkedin.svg" width="18" height="18" alt="LinkedIn" /></a>
   &nbsp;&nbsp;
-  <a href="mailto:lframoscontato@gmail.com" title="E-mail"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/mail-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./assets/icons/mail-light.svg" /><img src="./assets/icons/mail-dark.svg" width="18" height="18" alt="E-mail" /></picture></a>
+  <a href="mailto:lframoscontato@gmail.com" title="E-mail"><img src="./assets/icons/gmail.svg" width="18" height="18" alt="E-mail" /></a>
 </p>
