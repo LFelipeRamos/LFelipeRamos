@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Luiz Felipe Ramos — Desenvolvedor Web e Sistemas</title>
+  <desc id="desc">Banner de perfil de Luiz Felipe Ramos, desenvolvedor web e estagiário em Sistemas na UTFPR (DIPROSI/COGETI), com link para lframosportfolio.pages.dev</desc>
+  <defs>
+    <linearGradient id="bg-light" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faf8f5" />
+      <stop offset="100%" stop-color="#f1ece3" />
+    </linearGradient>
+    <radialGradient id="accent-wash-light" cx="92%" cy="12%" r="48%">
+      <stop offset="0%" stop-color="#a63d12" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#a63d12" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="frame-clip-light">
+      <rect x="1" y="1" width="1198" height="298" rx="20" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame-clip-light)">
+    <!-- Warm Stone Light Base -->
+    <rect width="1200" height="300" fill="url(#bg-light)" />
+    <rect width="1200" height="300" fill="url(#accent-wash-light)" />
+
+    <!-- Subtle Terracotta Editorial Accent Strip -->
+    <rect x="0" y="0" width="5" height="300" fill="#a63d12" />
+
+    <!-- Left Column: Brand Mark + Status -->
+    <g transform="translate(52, 44)">
+      <!-- Exact LF. Portfolio Monogram (42x42) -->
+      <rect width="42" height="42" rx="10" fill="#18181a" />
+      <path d="M11.5 12.5v17h8.2" fill="none" stroke="#faf8f5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M23 12.5h7.8M23 12.5v17M23 21h5.8" fill="none" stroke="#faf8f5" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="31.5" cy="29.5" r="2.6" fill="#e07543" />
+
+      <!-- Context Badge -->
+      <g transform="translate(56, 7)">
+        <rect width="222" height="28" rx="14" fill="#ffffff" stroke="#18181a" stroke-opacity="0.14" stroke-width="1" />
+        <circle cx="16" cy="14" r="4" fill="#a63d12" />
+        <text x="29" y="18.5" fill="#43413d" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600" letter-spacing="0.4">UTFPR · DIPROSI / COGETI</text>
+      </g>
+    </g>
+
+    <!-- Main Identity Typography -->
+    <text x="52" y="152" fill="#18181a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2">Luiz Felipe Ramos</text>
+    <text x="52" y="191" fill="#43413d" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="500" letter-spacing="-0.2">Desenvolvedor Web &amp; Estagiário em Sistemas</text>
+
+    <!-- Subtle Hairline Divider -->
+    <line x1="52" y1="218" x2="690" y2="218" stroke="#18181a" stroke-opacity="0.12" stroke-width="1" />
+
+    <!-- Stack & Location Metadata Row (single text with tspan for consistent cross-OS spacing) -->
+    <text x="52" y="250" fill="#5c5851" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" font-weight="600">PHP · PostgreSQL · React · TypeScript · Docker<tspan fill="#a63d12" font-weight="700">  /  </tspan><tspan fill="#5c5851" font-weight="500">Cornélio Procópio, PR</tspan></text>
+
+    <!-- Right Column: Portfolio Highlight Card -->
+    <g transform="translate(744, 42)">
+      <rect width="404" height="216" rx="16" fill="#ffffff" stroke="#18181a" stroke-opacity="0.13" stroke-width="1.2" />
+
+      <!-- Eyebrow -->
+      <text x="26" y="38" fill="#a63d12" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">PORTFÓLIO &amp; CURRÍCULO</text>
+
+      <!-- Proof Lines -->
+      <text x="26" y="74" fill="#18181a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">Sistema Apoio em produção</text>
+      <text x="26" y="99" fill="#5c5851" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">Apps web publicados, APIs, dados e</text>
+      <text x="26" y="118" fill="#5c5851" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400">visualizações de algoritmos.</text>
+
+      <!-- Terracotta Primary CTA Pill -->
+      <g transform="translate(26, 144)">
+        <rect width="352" height="46" rx="11" fill="#a63d12" />
+        <text x="22" y="28.5" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14.5" font-weight="700">lframosportfolio.pages.dev</text>
+        <!-- Crisp Arrow Up-Right Icon -->
+        <g transform="translate(316, 15)" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+          <path d="M2 14L14 2" />
+          <path d="M5 2h9v9" />
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Outer Crisp Hairline Border -->
+  <rect x="1" y="1" width="1198" height="298" rx="20" fill="none" stroke="#18181a" stroke-opacity="0.14" stroke-width="1.5" />
+</svg>
