@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://lframosportfolio.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LFelipeRamos/LFelipeRamos/output/graph-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LFelipeRamos/LFelipeRamos/output/graph-light.svg" /><img alt="Grafo de contribuições das últimas 24 semanas, arcos de Fibonacci e emblema Dice & Dragons" src="https://raw.githubusercontent.com/LFelipeRamos/LFelipeRamos/output/graph-dark.svg" width="100%" /></picture></a>
+  <a href="https://lframosportfolio.pages.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LFelipeRamos/LFelipeRamos/output/graph-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/LFelipeRamos/LFelipeRamos/output/graph-light.svg" /><img alt="Grafo de contribuições das últimas 24 semanas, arcos de Fibonacci e monograma LF." src="https://raw.githubusercontent.com/LFelipeRamos/LFelipeRamos/output/graph-dark.svg" width="100%" /></picture></a>
 </p>
 
 <p align="center">
