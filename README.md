@@ -10,12 +10,6 @@
   </picture>
 </p>
 
-<p align="center">
-  <a href="https://lframosportfolio.pages.dev/"><strong>portfólio</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://dice-dragons.vercel.app" title="Dice &amp; Dragons"><img src="./assets/icons/dice-dragons.svg" width="18" height="18" alt="Dice &amp; Dragons" /></a>
-  &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/luizfelipefernanderamos/" title="LinkedIn"><img src="./assets/icons/linkedin.svg" width="18" height="18" alt="LinkedIn" /></a>
-  &nbsp;&nbsp;
-  <a href="mailto:lframoscontato@gmail.com" title="E-mail"><img src="./assets/icons/gmail.svg" width="18" height="18" alt="E-mail" /></a>
+<p align="right">
+  <a href="https://lframosportfolio.pages.dev/" title="Portfólio"><img src="./assets/icons/lf-light.svg" width="28" height="28" alt="Portfólio" /></a>&nbsp;&nbsp;&nbsp;<a href="https://dice-dragons.vercel.app" title="Dice &amp; Dragons"><img src="./assets/icons/dice-dragons.svg" width="28" height="28" alt="Dice &amp; Dragons" /></a>&nbsp;&nbsp;&nbsp;<a href="https://www.linkedin.com/in/luizfelipefernanderamos/" title="LinkedIn"><img src="./assets/icons/linkedin.svg" width="28" height="28" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;<a href="mailto:lframoscontato@gmail.com" title="E-mail"><img src="./assets/icons/gmail.svg" width="28" height="28" alt="E-mail" /></a>
 </p>
