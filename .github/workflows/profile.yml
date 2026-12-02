@@ -26,11 +26,9 @@ jobs:
         with:
           node-version: 20
 
-      # PROFILE_TOKEN (a personal read-only token) lets the signature include
-      # private contributions; without it the Actions token is used.
       - name: Generate signature SVGs (dark & light)
         env:
-          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
           OUT_DIR: dist
         run: node scripts/generate-signature.mjs
