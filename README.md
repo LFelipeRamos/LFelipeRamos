@@ -13,21 +13,11 @@
 </p>
 
 <p align="center">
-  <a href="https://lframosportfolio.pages.dev/">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-lframosportfolio.pages.dev-E07543?style=for-the-badge&labelColor=181A1F" alt="Portfólio — lframosportfolio.pages.dev" />
-  </a>&nbsp;
-  <a href="https://lframosportfolio.pages.dev/cv/">
-    <img src="https://img.shields.io/badge/Curr%C3%ADculo-22252D?style=for-the-badge" alt="Currículo" />
-  </a>&nbsp;
-  <a href="https://www.linkedin.com/in/luizfelipefernanderamos/">
-    <img src="https://img.shields.io/badge/LinkedIn-22252D?style=for-the-badge" alt="LinkedIn" />
-  </a>&nbsp;
-  <a href="mailto:lframoscontato@gmail.com">
-    <img src="https://img.shields.io/badge/E--mail-22252D?style=for-the-badge" alt="E-mail" />
-  </a>&nbsp;
-  <a href="https://lattes.cnpq.br/6764003305289555">
-    <img src="https://img.shields.io/badge/Lattes-22252D?style=for-the-badge" alt="Currículo Lattes" />
-  </a>
+  <a href="https://lframosportfolio.pages.dev/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-lframosportfolio.pages.dev-E07543?style=for-the-badge&labelColor=181A1F" alt="Portfólio — lframosportfolio.pages.dev" /></a>
+  <a href="https://lframosportfolio.pages.dev/cv/"><img src="https://img.shields.io/badge/Curr%C3%ADculo-22252D?style=for-the-badge" alt="Currículo" /></a>
+  <a href="https://www.linkedin.com/in/luizfelipefernanderamos/"><img src="https://img.shields.io/badge/LinkedIn-22252D?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="mailto:lframoscontato@gmail.com"><img src="https://img.shields.io/badge/E--mail-22252D?style=for-the-badge" alt="E-mail" /></a>
+  <a href="https://lattes.cnpq.br/6764003305289555"><img src="https://img.shields.io/badge/Lattes-22252D?style=for-the-badge" alt="Currículo Lattes" /></a>
 </p>
 
 ---
@@ -45,7 +35,7 @@ Fora do estágio, construo aplicações web publicadas com foco em clareza de do
 | **Portfólio de Receitas** | Sistema web com autenticação por sessão, bcrypt e papéis de acesso; entidades relacionais N:N em PostgreSQL (Sequelize) e comentários em MongoDB, containerizado com Docker. | `Node.js` `Express` `PostgreSQL` `MongoDB` `Docker` | [Código](https://github.com/LFelipeRamos/Portfolio_de_Receitas) |
 | **SGRIF** | Sistema de reserva de salas, inventário de equipamentos por espaço e registro de ocorrências para o IFPR Campus Jacarezinho, estruturado em controllers, models e DAOs com PDO. | `PHP` `MySQL` `PDO` `Bootstrap` | [Código](https://github.com/LFelipeRamos/sgrif) |
 | **GrafoSUS** | Simulação em C de rede de encaminhamento de pacientes entre unidades de saúde com grafo direcionado ponderado, listas de adjacência, DFS com backtracking e BFS com fila. | `C` `Grafos` `DFS` `BFS` `Makefile` | [Código](https://github.com/LFelipeRamos/GrafoSUS) |
-| **Fibonacci Interativo** | Visualização passo a passo comparando recursão simples e programação dinâmica (tabela e espiral), construída sem dependências externas. | `HTML` `CSS` `JavaScript` | [Página ↗](https://fibonacci-interativo.pages.dev/)<br>[Detalhes](https://lframosportfolio.pages.dev/#fibonacci) |
+| **Fibonacci Interativo** | Visualização passo a passo comparando recursão simples e programação dinâmica (tabela e espiral), construída sem dependências externas. | `HTML` `CSS` `JavaScript` | [Site ↗](https://fibonacci-interativo.pages.dev/)<br>[Detalhes](https://lframosportfolio.pages.dev/#fibonacci) |
 
 > Também vale conferir o código do **[Portfólio](https://github.com/LFelipeRamos/Portfolio)** ([site ↗](https://lframosportfolio.pages.dev/)) e o protótipo em equipe **[Games2U](https://github.com/LFelipeRamos/Games2U)** ([demo ↗](https://games2you.vercel.app)).
 
