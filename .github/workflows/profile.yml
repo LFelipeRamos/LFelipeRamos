@@ -1,4 +1,4 @@
-name: Update profile visuals
+name: Update profile signature
 
 on:
   schedule:
@@ -8,7 +8,7 @@ on:
     branches:
       - main
     paths:
-      - 'scripts/generate-graph.mjs'
+      - 'scripts/generate-signature.mjs'
       - '.github/workflows/profile.yml'
 
 permissions:
@@ -26,20 +26,14 @@ jobs:
         with:
           node-version: 20
 
-      - name: Generate commit constellation SVG (dark & light)
+      # PROFILE_TOKEN (a personal read-only token) lets the signature include
+      # private contributions; without it the Actions token is used.
+      - name: Generate signature SVGs (dark & light)
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
           GITHUB_USER: ${{ github.repository_owner }}
           OUT_DIR: dist
-        run: node scripts/generate-graph.mjs
-
-      - name: Generate terracotta contribution snake (dark & light)
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            dist/snake-light.svg?palette=github-light&color_snake=#6f1819&color_dots=#ede8df,#e8ccb8,#dc9d7b,#c6683d,#a63d12
-            dist/snake-dark.svg?palette=github-dark&color_snake=#d2a85b&color_dots=#161b22,#3d241b,#6d3622,#a84f2c,#e07543
+        run: node scripts/generate-signature.mjs
 
       - name: Publish generated SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
